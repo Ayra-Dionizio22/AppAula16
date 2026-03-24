@@ -2,7 +2,7 @@ import { useState } from "react";
 import { KeyboardAvoidingView, StyleSheet, Text, TextInput, TouchableOpacity, View } from "react-native";
 
 export default function App() {
-    const [lista, setLista] = useState([]); //array vazio
+    const [lista, setLista] = useState([]);
 
     const [nome, setNome] = useState('');
     const [email, setEmail] = useState('');
@@ -13,13 +13,12 @@ export default function App() {
     const canSubmit = Boolean(nome && email && telefone);
 
 
-    //Entender esta função
     function submitForm(nome, email, telefone) {
-        if (submitted === true) return null; //verificação seele ja criou uma vez
+        if (submitted === true) return null;
         if (email.includes("@") === false) return null;
 
 
-        const formulario = { //objeto
+        const formulario = {
             nome: nome,
             email: email,
             telefone: telefone
